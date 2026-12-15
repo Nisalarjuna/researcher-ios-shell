@@ -1,0 +1,31 @@
+name: ResearcherShell
+options:
+  bundleIdPrefix: com.nisalarjuna
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  ResearcherShell:
+    type: application
+    platform: iOS
+    sources:
+      - ResearcherShell
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.nisalarjuna.researchershell
+        PRODUCT_NAME: Researcher
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.9"
+        CODE_SIGN_IDENTITY: ""
+        CODE_SIGNING_REQUIRED: NO
+        CODE_SIGNING_ALLOWED: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Researcher
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_ColorName: LaunchBg
+        INFOPLIST_KEY_UILaunchScreen_ImageName: LaunchLogo
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
